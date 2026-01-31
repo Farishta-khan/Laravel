@@ -32,14 +32,17 @@ class SavingAccount extends Account{
 }
 class currentAccount extends Account{
     public $fee;
-    
+    public function __construct($balance,$fee){
+        parent::__construct($balance);
+        $this->fee=$fee;
+
 }
-$savingAccount = new SavingAccount(10000,10);
-$balance=$savingAccount->getBalance();
-echo 'Balance before interest:' . $balance;
-$savingAccount->deposit(10000);
-$savingBalance =$savingAccount->getBalance();
-echo '<br> Saving Balance :'.$savingBalance;
+// $savingAccount = new SavingAccount(10000,10);
+// $balance=$savingAccount->getBalance();
+// echo 'Balance before interest:' . $balance;
+// $savingAccount->deposit(10000);
+// $savingBalance =$savingAccount->getBalance();
+// echo '<br> Saving Balance :'.$savingBalance;
 
 
 
