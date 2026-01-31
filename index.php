@@ -34,7 +34,7 @@ class currentAccount extends Account{
     public $fee;
     public function __construct($balance,$fee){
         parent::__construct($balance);
-        $this->fee=$fee;
+        $this->fee=$fee;     
 
 }
 // $savingAccount = new SavingAccount(10000,10);
